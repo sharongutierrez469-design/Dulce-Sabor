@@ -20,4 +20,4 @@ Proyecto final del curso **INF 122**: aplicación web de repostería y postres a
 
 1. Clonar el repositorio:
 ```bash
-git clone [https://github.com/sharongutierrez469-design/Dulce-Sabor.git](https://github.com/sharongutierrez469-design/Dulce-Sabor.git)
+git clone https://github.com/sharongutierrez469-design/Dulce-Sabor.git
