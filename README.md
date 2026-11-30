@@ -1,6 +1,6 @@
 # Dulce Sabor
 
-Proyecto final semestral de **INF 122 (Programación Web I)**: aplicación web de repostería y postres artesanales con servidor **Node.js** y **Express**, integración de **Vue.js** en el frontend y control de versiones con **Git** y **GitHub**.
+Proyecto final del curso **INF 122**: aplicación web de repostería y postres artesanales construida con servidor **Node.js** y **Express**, integración de **Vue.js** en el frontend y control de versiones con **Git** y **GitHub**.
 
 ## Tecnologías utilizadas
 - **Backend:** Node.js y Express (`server.js`, `package.json`)
@@ -19,6 +19,5 @@ Proyecto final semestral de **INF 122 (Programación Web I)**: aplicación web d
 ## Ejecución Local
 
 1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/sharongutierrez469-design/Dulce-Sabor.git
-  
+```bash
+git clone [https://github.com/sharongutierrez469-design/Dulce-Sabor.git](https://github.com/sharongutierrez469-design/Dulce-Sabor.git)
