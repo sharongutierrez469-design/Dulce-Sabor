@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Sabor - Información y Menú</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+  <!-- Importamos Vue 3 desde CDN oficial -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Dulce Sabor</h1>
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="informacion.html" aria-current="page">Información</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Información de Nuestros Productos</h2>
+      <p>Ofrecemos una amplia variedad de opciones dulces adaptadas a tus gustos y necesidades especiales:</p>
+      <ul>
+        <li>Pasteles personalizados para bodas, cumpleaños y eventos especiales.</li>
+        <li>Cupcakes decorados y galletas temáticas.</li>
+        <li>Postres individuales (cheesecakes, tartas y mousses).</li>
+      </ul>
+    </section>
+
+    <!-- APLICACIÓN INTERACTIVA CON VUE.JS (Proyecto Final) -->
+    <section id="app-vue-menu">
+      <h2>Menú Interactivo y Cotizador (Vue.js + API Express)</h2>
+      <p>Filtra nuestros productos cargados desde el servidor y arma tu pedido estimado:</p>
+
+      <!-- Filtro reactivo por categoría -->
+      <div class="campo" style="max-width: 300px; margin: 0 auto 20px auto;">
+        <label for="filtro-cat">Filtrar por categoría:</label>
+        <select id="filtro-cat" v-model="categoriaSeleccionada">
+          <option value="Todas">Todas las categorías</option>
+          <option value="Pasteles">Pasteles</option>
+          <option value="Cupcakes">Cupcakes</option>
+          <option value="Postres Individuales">Postres Individuales</option>
+          <option value="Galletas">Galletas</option>
+        </select>
+      </div>
+
+      <!-- Mensaje de carga o error si falla la API -->
+      <p v-if="cargando" style="text-align: center;">Cargando menú desde el servidor...</p>
+      <p v-if="error" class="error">{{ error }}</p>
+
+      <!-- Renderizado declarativo de tarjetas con v-for -->
+      <div class="contenedor-tarjetas" v-if="!cargando">
+        <article class="producto" v-for="item in productosFiltrados" :key="item.id">
+          <div>
+            <span style="background: #FCE4EC; color: #D81B60; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">
+              {{ item.categoria }}
+            </span>
+            <h3>{{ item.nombre }}</h3>
+            <p>{{ item.descripcion }}</p>
+          </div>
+          <div>
+            <p><strong>Precio:</strong> ${{ item.precio.toFixed(2) }}</p>
+            <button class="btn" @click="agregarAlPedido(item)">+ Agregar</button>
+          </div>
+        </article>
+      </div>
+
+      <hr>
+
+      <!-- Resumen reactivo del pedido -->
+      <div style="background: #FFF9FA; padding: 20px; border-radius: 10px; border: 1px solid #F8BBD0; text-align: center;">
+        <h3>Tu Pedido Estimado ({{ totalArticulos }} artículos)</h3>
+        <p v-if="pedido.length === 0">Aún no has agregado postres a tu cotización.</p>
+        <ul v-else style="list-style: none; padding: 0; max-width: 450px; margin: 15px auto;">
+          <li v-for="(prod, index) in pedido" :key="index" style="display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px dashed #F8BBD0;">
+            <span>{{ prod.nombre }}</span>
+            <span>
+              <strong>${{ prod.precio.toFixed(2) }}</strong>
+              <button @click="quitarDelPedido(index)" style="margin-left: 10px; background: #c62828; color: white; border: none; border-radius: 4px; cursor: pointer; padding: 2px 7px;">X</button>
+            </span>
+          </li>
+        </ul>
+        <p style="font-size: 18px; color: #D81B60;"><strong>Total a pagar: ${{ totalPagar.toFixed(2) }}</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dulce Sabor. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery.js"></script>
+  <script src="js/app.js" defer></script>
+  <!-- Lógica comentada de nuestra app Vue -->
+  <script src="js/menu.js"></script>
+</body>
+</html>

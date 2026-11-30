@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Sabor - Inicio</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dulce Sabor</h1>
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="informacion.html">Información</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Bienvenidos a Dulce Sabor</h2>
+      <p>En Dulce Sabor nos dedicamos a la elaboración de postres artesanales, galletas finas y pasteles personalizados hechos con los ingredientes más frescos y de la más alta calidad.</p>
+      <p>Cada una de nuestras recetas está diseñada para ofrecerte un equilibrio perfecto de textura y sabor, convirtiendo cada celebración en un recuerdo inolvidable.</p>
+
+      <!-- Audio de Fondo (Lab 6) -->
+      <div class="multimedia-box">
+        <h3>Música Ambiental</h3>
+        <audio id="audio-fondo" loop src="audio/musica.mp3"></audio>
+        <button id="btn-musica" class="btn">Reproducir Música de Fondo</button>
+      </div>
+
+      <!-- Canvas Sello de Calidad (Lab 6) -->
+      <div class="canvas-box">
+        <h3>Garantía de Calidad</h3>
+        <canvas id="canvasSello" width="200" height="100"></canvas>
+      </div>
+    </section>
+
+    <!-- Contenedor exclusivo para productos dinámicos (Lab 5) -->
+    <section>
+      <h2>Novedades Destacadas</h2>
+      <div id="contenedor-dinamico"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dulce Sabor. Todos los derechos reservados.</p>
+  </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/jquery.js"></script>
+<script src="js/app.js" defer></script>
+
+</body>
+</html>

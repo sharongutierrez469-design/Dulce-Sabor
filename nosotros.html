@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Sabor - Nosotros</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dulce Sabor</h1>
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="informacion.html">Información</a></li>
+        <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+        <li><a href="contacto.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre Nosotros</h2>
+      <p>Dulce Sabor nació con el sueño de compartir la pasión por la repostería tradicional combinada con técnicas modernas de decoración.</p>
+      <p>Nuestro equipo de reposteros trabaja cada día con entusiasmo para llevar alegría a tu mesa a través de sabores creativos y presentaciones impecables.</p>
+
+      <!-- Video sin controls (Lab 6) -->
+      <div class="multimedia-box">
+        <h3>Conoce Nuestra Repostería</h3>
+        <video id="video-postres">
+          <source src="video/preparacion.mp4" type="video/mp4">
+          Tu navegador no soporta el formato de video.
+        </video>
+        <button id="btn-video" class="btn">Reproducir Video</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dulce Sabor. Todos los derechos reservados.</p>
+  </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/jquery.js"></script>
+<script src="js/app.js" defer></script>
+
+</body>
+</html>

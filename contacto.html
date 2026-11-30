@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Sabor - Contáctanos</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dulce Sabor</h1>
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="informacion.html">Información</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" aria-current="page">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contáctanos</h2>
+      <p>¿Tienes alguna pregunta o quieres hacer un pedido especial? Escríbenos.</p>
+      
+      <form id="form-contacto">
+        <div class="campo">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required>
+        </div>
+
+        <div class="campo">
+          <label for="motivo">Asunto / Motivo:</label>
+          <select id="motivo" name="motivo">
+            <option value="general">Consulta general</option>
+            <option value="reserva">Pedido de pastel</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <div class="campo" id="campo-especificar" style="display: none;">
+          <label for="detalle-motivo">Especifique el motivo:</label>
+          <input type="text" id="detalle-motivo" name="detalle-motivo">
+        </div>
+
+        <fieldset>
+          <legend>¿Cómo prefieres que te contactemos?</legend>
+          <div class="opcion-radio">
+            <input type="radio" id="contacto-correo" name="metodo" value="correo electrónico" checked>
+            <label for="contacto-correo">Por correo electrónico</label>
+          </div>
+          <div class="opcion-radio">
+            <input type="radio" id="contacto-telefono" name="metodo" value="teléfono">
+            <label for="contacto-telefono">Por teléfono</label>
+          </div>
+          <div class="opcion-radio">
+            <input type="radio" id="contacto-whatsapp" name="metodo" value="WhatsApp">
+            <label for="contacto-whatsapp">Por WhatsApp</label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+        <p id="form-mensaje"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dulce Sabor. Todos los derechos reservados.</p>
+  </footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/jquery.js"></script>
+<script src="js/app.js" defer></script>
+
+</html>
